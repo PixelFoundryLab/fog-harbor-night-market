@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Fog Harbor Night Market — Spot the Difference 雾港夜市找不同</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #070d20;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, "Songti SC", serif;
+  }
+  #wrap { width: min(1280px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    cursor: crosshair; touch-action: manipulation;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.65);
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"
+    aria-label="Fog Harbor Night Market spot the difference game: two pictures side by side, click where they changed"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
